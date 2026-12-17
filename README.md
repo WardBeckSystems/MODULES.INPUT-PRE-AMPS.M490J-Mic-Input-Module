@@ -15,6 +15,8 @@ Ward-Beck Systems M490J, 1983|16. Wiki page: [M490J on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [1 topic](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1983 - M490J - P002 - 1-1.jpg](MANUALS/1983%20-%20M490J%20-%20P002%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
